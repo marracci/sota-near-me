@@ -14,7 +14,7 @@ It runs entirely in your browser. There's **no server, no account, no API key, a
 
 ## Disclaimer
 
-`SOTA Near Me` is an independent project. It is **not affiliated with or endorsed by** Summits on the Air (SOTA), SOTAwatch, SOTLAS or OpenTopoMap. "Summits on the Air" and "SOTA" are names of the SOTA programme.
+`SOTA Near Me` is an independent project. It is **not affiliated with or endorsed by** Summits on the Air (SOTA), SOTAwatch, SOTLAS or OpenTopoMap. "Summits on the Air" and "SOTA" are names of the [SOTA programme](https://www.sota.org.uk).
 
 Alert times, frequencies and locations are whatever activators posted. Always confirm on air.
 
@@ -116,4 +116,4 @@ Please use these free services considerately. The app queries only when you pres
 
 [MIT](LICENSE) © 2026 B.J. Marraccini
 
-73! [KD7MTN](https://qrz.com/db/kd7mtn)
+73 de [N7MTX](https://qrz.com/db/n7mtx)
